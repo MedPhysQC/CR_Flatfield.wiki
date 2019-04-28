@@ -25,7 +25,7 @@ It is assumed an attenuating medium such as a 2 mm Cu filter or 20 mm Al filter 
 ## Selector
 
 ### input data
-The analysis module expects either a dicom_series of dicom study, depending on the acquisition protocol.
+The analysis module expects either a dicom series or dicom study, depending on the acquisition protocol.
 
 ### config
 Several config.json files for analysis at dicom_series and dicom_study level are provided.
