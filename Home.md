@@ -14,10 +14,9 @@ None
 
 ### Packages (pip)
 
-* pylab
 * numpy
 * pydicom
-* scikit-image
+* scipy
 * matplotlib
 
 ## Acquisition protocol
