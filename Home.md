@@ -73,20 +73,20 @@ The roi size can be altered in the config and is 18% of the image height/width b
 
 ## Results
 Apart from the image quality parameters mentioned in the Analysis section, the following dicom tags are extracted if available:
-	*	0x0018,0x115E  Dose Area Product (DAP)
-	*	0x0018,0x1411  Exposure Index (EI)
-	*	0x0018,0x1405  Reached Exposure value (REX)
-	*	0x0018,0x1153  Exposure in uAs
-	*	0x0018,0x1152  Exposure in mAs
-	*	0x0018,0x0060  kVp
-	*	0x0018,0x1110  Source to Detector Image Distance (SID)
-	*	0x0018,0x1702  Collimator Left Vertical position
-	*	0x0018,0x1704  Collimator Right Vertical position
-	*	0x0018,0x1706  Upper Horizontal position
-	*	0x0018,0x1706  Lower Horizontal position
-	*	0x0018,0x1166  Grid
-	*	0x0018,0x7050  Filter
-	*	0x0018,0x1160  Filter
-	*	0x0018,0x1020  Software version
-	*	0x0018,0x700A  Detector ID
-	*	0x0018,0x700C  Date of last calibration
+*	0x0018,0x115E  Dose Area Product (DAP)
+*	0x0018,0x1411  Exposure Index (EI)
+*	0x0018,0x1405  Reached Exposure value (REX)
+*	0x0018,0x1153  Exposure in uAs
+*	0x0018,0x1152  Exposure in mAs
+*	0x0018,0x0060  kVp
+*	0x0018,0x1110  Source to Detector Image Distance (SID)
+*	0x0018,0x1702  Collimator Left Vertical position
+*	0x0018,0x1704  Collimator Right Vertical position
+*	0x0018,0x1706  Upper Horizontal position
+*	0x0018,0x1706  Lower Horizontal position
+*	0x0018,0x1166  Grid
+*	0x0018,0x7050  Filter
+*	0x0018,0x1160  Filter
+*	0x0018,0x1020  Software version
+*	0x0018,0x700A  Detector ID
+*	0x0018,0x700C  Date of last calibration
