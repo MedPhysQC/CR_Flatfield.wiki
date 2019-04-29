@@ -41,7 +41,7 @@ The analysis module expects either a dicom series or dicom study, depending on t
 ### config
 A config.json file for analysis at dicom_series is provided.
 
-The config describes 3 different actions for the module:
+The config describes 2 different actions for the module:
 
 * **acqdatetime** Extracts the correct data/time for the analysed dicom file. Does not take any parameters.
 * **buckymain** The actual image analysis.
