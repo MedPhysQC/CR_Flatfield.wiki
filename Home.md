@@ -62,7 +62,8 @@ PatientName, Modality, StationName, StudyDescription and/or SeriesDescription
 
 The main routine does the following to process a list of dicom series objects:
 -	The ProtocolName is read from the configured dicom-tag 
--	<INCOMPLETE>
+-	Five regions of interest (roi) are placed
+
 
 ## Results
 <FIXME!>
