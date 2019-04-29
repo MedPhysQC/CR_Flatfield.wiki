@@ -2,10 +2,11 @@
 
 ## Summary
 This module is a simple implementation for flatfield image analysis.
-Flatfield image analysis is meant to support a simple QC program.
+Flatfield image analysis is meant to support a simple QC program (QC-light).
 
 ## Status
-Not released.
+Not released.   
+Successfully tested on Oldelft Bucky systems (Amsterdam UMC, location AMC).
 
 ## Dependencies
 ### Packages (apt/yum)
@@ -20,7 +21,17 @@ None
 * matplotlib
 
 ## Acquisition protocol
-It is assumed an attenuating medium such as a 2 mm Cu filter or 20 mm Al filter has been used to create the image.
+Acquisition settings can vary between centers. Sample protocol for Oldelft bucky systems:   
+Place an attenuating medium such as a 2mm Cu filter or 20mm Al filter between x-ray tube and detector.
+Create uniform images for all available detectors, using the following settings:   
+
+| small detector | wall detector | table detector |
+| -------------- | ------------- | -------------- |
+| 65 kV          | 85 kV         | 70 kV          |
+| 500 mA         | 500 mA        | 320 mA         |
+| 12 mAs         | AEC           | AEC            |
+| large focus    | large focus   | large focus    |
+| 1m FFD         | 1.5m FFD      | 1.5 FFD        |
 
 ## Selector
 
@@ -28,7 +39,7 @@ It is assumed an attenuating medium such as a 2 mm Cu filter or 20 mm Al filter 
 The analysis module expects either a dicom series or dicom study, depending on the acquisition protocol.
 
 ### config
-Several config.json files for analysis at dicom_series and dicom_study level are provided.
+A config.json file for analysis at dicom_series is provided.
 
 The config describes 3 different actions for the module:
 
