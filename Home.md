@@ -64,7 +64,12 @@ The main routine does the following to process a list of dicom series objects:
 -	The ProtocolName is read from the configured dicom-tag 
 -	Five regions of interest (roi) are placed as follows:   
 [[images/roi_definitions.png]]   
-The roi size can be altered in the config and is 18% of the image height/width by default.
+The roi size can be altered in the config and is 18% of the image height/width by default.   
+-	The following image quality parameters are calculated :
+	*	for each roi: signal-to-noise ratio (SNR), defined as average pixel value divided by the standard deviation
+	*	homogeneity based on the difference between the center roi (=reference) and the outer rois. The maximum deviation should be below 10%.
+	*	image thumbnail with superimposed rois.
+-	...
 
 ## Results
 <FIXME!>
