@@ -69,7 +69,10 @@ The roi size can be altered in the config and is 18% of the image height/width b
 	*	for each roi: signal-to-noise ratio (SNR), defined as average pixel value divided by the standard deviation
 	*	homogeneity based on the difference between the center roi (=reference) and the outer rois. The maximum deviation should be below 10%.
 	*	image thumbnail with superimposed rois.
--	The following dicom tags are extracted if available:
+
+
+## Results
+Apart from the image quality parameters mentioned in the Analysis section, the following dicom tags are extracted if available:
 	*	0x0018,0x115E  Dose Area Product (DAP)
 	*	0x0018,0x1411  Exposure Index (EI)
 	*	0x0018,0x1405  Reached Exposure value (REX)
@@ -87,6 +90,3 @@ The roi size can be altered in the config and is 18% of the image height/width b
 	*	0x0018,0x1020  Software version
 	*	0x0018,0x700A  Detector ID
 	*	0x0018,0x700C  Date of last calibration
-
-## Results
-<FIXME!>
