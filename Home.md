@@ -44,8 +44,7 @@ A config.json file for analysis at dicom_series is provided.
 The config describes 3 different actions for the module:
 
 * **acqdatetime** Extracts the correct data/time for the analysed dicom file. Does not take any parameters.
-* **header_series** Extracts several tags from the analysed dicom file, that can be used to validate if the correct acquisition protocol has been used. The parameter "info" can be adjusted if more header information is needed.
-* **qc_series** The actual image analysis.
+* **buckymain** The actual image analysis.
 
 ### meta
 <FIXME!>
