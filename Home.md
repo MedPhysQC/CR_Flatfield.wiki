@@ -65,11 +65,28 @@ The main routine does the following to process a list of dicom series objects:
 -	Five regions of interest (roi) are placed as follows:   
 [[images/roi_definitions.png]]   
 The roi size can be altered in the config and is 18% of the image height/width by default.   
--	The following image quality parameters are calculated :
+-	The following image quality parameters are calculated:
 	*	for each roi: signal-to-noise ratio (SNR), defined as average pixel value divided by the standard deviation
 	*	homogeneity based on the difference between the center roi (=reference) and the outer rois. The maximum deviation should be below 10%.
 	*	image thumbnail with superimposed rois.
--	...
+-	The following dicom tags are extracted if available:
+	*	0x0018,0x115E  Dose Area Product (DAP)
+	*	0x0018,0x1411  Exposure Index (EI)
+	*	0x0018,0x1405  Reached Exposure value (REX)
+	*	0x0018,0x1153  Exposure in uAs
+	*	0x0018,0x1152  Exposure in mAs
+	*	0x0018,0x0060  kVp
+	*	0x0018,0x1110  Source to Detector Image Distance (SID)
+	*	0x0018,0x1702  Collimator Left Vertical position
+	*	0x0018,0x1704  Collimator Right Vertical position
+	*	0x0018,0x1706  Upper Horizontal position
+	*	0x0018,0x1706  Lower Horizontal position
+	*	0x0018,0x1166  Grid
+	*	0x0018,0x7050  Filter
+	*	0x0018,0x1160  Filter
+	*	0x0018,0x1020  Software version
+	*	0x0018,0x700A  Detector ID
+	*	0x0018,0x700C  Date of last calibration
 
 ## Results
 <FIXME!>
