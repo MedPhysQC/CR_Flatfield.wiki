@@ -62,9 +62,8 @@ PatientName, Modality, StationName, StudyDescription and/or SeriesDescription
 
 The main routine does the following to process a list of dicom series objects:
 -	The ProtocolName is read from the configured dicom-tag 
--	Five regions of interest (roi) are placed as follows:
-
-![roi_definitions](https://user-images.githubusercontent.com/2478527/56899391-9ee42780-6a93-11e9-8a0f-36a3897ec735.png)   
+-	Five regions of interest (roi) are placed as follows:   
+[[images/roi_definitions.png]]   
 The roi size can be altered in the config and is 18% of the image height/width by default.
 
 ## Results
