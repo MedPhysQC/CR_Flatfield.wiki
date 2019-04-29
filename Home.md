@@ -46,6 +46,12 @@ The config describes 2 different actions for the module:
 * **acqdatetime** Extracts the correct data/time for the analysed dicom file. Does not take any parameters.
 * **buckymain** The actual image analysis.
 
+Parameters:   
+* **protocoltag**: determines which dicom tag should be used for reading out the protocol name. This name will used to prefix the result names (enables analysis at study level; otherwise results will be overwritten in case of multiple series). Commonly used dicom-tags:      
+0x0018,0x1030 ProtocolName   
+0x0008,0x103E SeriesDescription
+* **ROIsize [%]**: specify the size of the five regions of interest, as percentage of the height/width (default 18).
+
 ### meta
 <FIXME!>
 
@@ -55,7 +61,7 @@ PatientName, Modality, StationName, StudyDescription and/or SeriesDescription
 ## Analysis
 
 The main routine does the following to process a list of dicom series objects:
--	First we read the ProtocolName (DICOM tag 0018,1030) (ProtocolName) 
+-	The ProtocolName is read from the configured dicom-tag 
 -	<INCOMPLETE>
 
 ## Results
