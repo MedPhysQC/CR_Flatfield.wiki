@@ -23,7 +23,7 @@ None
 ## Acquisition protocol
 Acquisition settings can vary between centers. Sample protocol for Oldelft bucky systems:   
 Place an attenuating medium such as a 2mm Cu filter or 20mm Al filter between x-ray tube and detector.
-Create uniform images for all available detectors, using the following settings:   
+Create uniform images for all available detectors (or all available ionisation chambers), using the following settings:   
 
 | small detector | wall detector | table detector |
 | -------------- | ------------- | -------------- |
