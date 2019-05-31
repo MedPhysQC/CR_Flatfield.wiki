@@ -7,7 +7,7 @@ Flatfield image analysis is meant to support a simple QC program (QC-light).
 ## Status
 Not released.   
 Successfully tested on Oldelft Bucky systems (Amsterdam UMC, location AMC).
-Previous releases were tested on Oldelft Bucky systems (LUMC) and a Philips system (Amsterdam UMC, location VUmc)
+Previous versions were tested on Oldelft Bucky systems (LUMC) and a Philips system (Amsterdam UMC, location VUmc)
 
 ## Dependencies
 ### Packages (apt/yum)
