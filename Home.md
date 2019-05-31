@@ -7,6 +7,7 @@ Flatfield image analysis is meant to support a simple QC program (QC-light).
 ## Status
 Not released.   
 Successfully tested on Oldelft Bucky systems (Amsterdam UMC, location AMC).
+Previous releases were tested on Oldelft Bucky systems (LUMC) and a Philips system (Amsterdam UMC, location VUmc)
 
 ## Dependencies
 ### Packages (apt/yum)
@@ -22,8 +23,8 @@ None
 
 ## Acquisition protocol
 Acquisition settings can vary between centers. Sample protocol for Oldelft bucky systems:   
-Place an attenuating medium such as a 2mm Cu filter or 20mm Al filter between x-ray tube and detector.
-Create uniform images for all available detectors (or all available ionisation chambers), using the following settings:   
+Place a homogeneously attenuating medium such as a 2mm Cu filter or 20mm Al filter between x-ray tube and detector.
+Create uniform images for all available detectors and all available ionisation chambers of those detectors, using the following settings:   
 
 | small detector | wall detector | table detector |
 | -------------- | ------------- | -------------- |
@@ -39,18 +40,18 @@ Create uniform images for all available detectors (or all available ionisation c
 The analysis module expects either a dicom series or dicom study, depending on the acquisition protocol.
 
 ### config
-A config.json file for analysis at dicom_series is provided.
+A config.json file for analysis of the dicom_series is provided.
 
 The config describes 2 different actions for the module:
 
-* **acqdatetime** Extracts the correct data/time for the analysed dicom file. Does not take any parameters.
+* **acqdatetime** Extracts the correct date/time for the analysed dicom file. Does not take any parameters.
 * **buckymain** The actual image analysis.
 
 Parameters:   
-* **protocoltag**: determines which dicom tag should be used for reading out the protocol name. This name will used to prefix the result names (enables analysis at study level; otherwise results will be overwritten in case of multiple series). Commonly used dicom-tags:      
+* **protocoltag**: determines which dicom tag should be used for reading out the protocol name. This name will be used to prefix the result names (enables analysis at study level; otherwise results will be overwritten in case of multiple series). Commonly used dicom-tags:      
 0x0018,0x1030 ProtocolName   
 0x0008,0x103E SeriesDescription
-* **ROIsize [%]**: specify the size of the five regions of interest, as percentage of the height/width (default 18).
+* **ROIsize [%]**: specify the size of the five regions of interest, as percentage of the height/width of the image (default 18).
 
 ### meta
 <FIXME!>
@@ -67,7 +68,7 @@ The main routine does the following to process a list of dicom series objects:
 The roi size can be altered in the config and is 18% of the image height/width by default.   
 -	The following image quality parameters are calculated:
 	*	for each roi: signal-to-noise ratio (SNR), defined as average pixel value divided by the standard deviation
-	*	homogeneity based on the difference between the center roi (=reference) and the outer rois. The maximum deviation should be below 10%.
+	*	homogeneity based on the difference between the mean pixel value in all five roi's (=reference) and the mean pixel value in each individual roi. The maximum deviation should be below 10%.
 	*	image thumbnail with superimposed rois.
 
 
