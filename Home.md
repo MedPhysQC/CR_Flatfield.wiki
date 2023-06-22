@@ -10,7 +10,7 @@ Successfully tested on Oldelft Bucky systems and Samsung Bucky systems (Amsterda
 Previous versions were tested on Oldelft Bucky systems (LUMC) and a Philips system (Amsterdam UMC, location VUmc)
 
 ## CALL FOR VALIDATION AND FEEDBACK
-More validation is desirable before release of this module. __Medical Physics staff of other hospitals than the ones mentioned above are invited to validate this module for local Bucky equipment and to provide feedback.__ Feedback can be sent to c.denharder@amsterdamumc.nl
+More validation is desirable before release of this module. _Medical Physics staff of other hospitals than the ones mentioned above are invited to validate this module for local Bucky equipment and to provide feedback._ Feedback can be sent to c.denharder@amsterdamumc.nl
 
 ## Dependencies
 ### Packages (apt/yum)
