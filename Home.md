@@ -5,7 +5,7 @@ This module is a simple implementation for flatfield image analysis.
 Flatfield image analysis is meant to support a simple QC program (QC-light).
 
 ## Status
-Not released.   
+Released.   
 Successfully tested on Oldelft Bucky systems and Samsung Bucky systems (Amsterdam UMC, location AMC).
 Previous versions were tested on Oldelft Bucky systems (LUMC) and a Philips system (Amsterdam UMC, location VUmc)
 
